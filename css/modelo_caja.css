@@ -1,0 +1,38 @@
+a{
+    border: 2px black solid;
+    margin: 20px;
+    padding: 10px;
+}
+nav{
+    border: 3px red solid;
+    margin: 20px;
+    padding: 30px;
+}
+h1{
+    text-align: center;
+    border-top: 5px solid blue;
+    border-bottom: 10px solid red;
+    border-right: 15px solid black;
+    border-left: 20px solid green;
+    margin-left: 20px;
+    margin-right: 40px;
+    margin-top: 100px;
+    margin-bottom: 80px;
+    padding-top: 100px;
+    padding-bottom: 150px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+header{
+    border: 5px aqua solid;
+}
+body{
+    border: 1px black solid;
+}
+.parrafo2{
+    border-width: 10px 40px 60px 5px;
+    border-color: aquamarine red blue yellow;
+    border-style: dashed solid groove double;
+    padding: 15px 50px 75px 100px;
+    margin: 20px 40px 60px 100px;
+}
